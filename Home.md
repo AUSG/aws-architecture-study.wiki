@@ -1,1 +1,1 @@
-Welcome to the aws-architecture-study wiki!
+스터디 운영 방안은 오른쪽 메뉴를 참고하세요! >>>>>>>>>>>>>
